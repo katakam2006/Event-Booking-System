@@ -1,0 +1,16 @@
+booking_id,event_id,event_title,student_name,student_email,status,attendance_status,qr_code,booking_date
+1,1,AI & ML Workshop,Demo Student,student@example.com,booked,Attended,SE-TICKET-01-STUDENT,2026-10-01 10:15:00
+2,2,Hackathon 2026,Katakam Dhanushya,katakamdhanushya@gmail.com,booked,Attended,SE-TICKET-02-KATAKAM,2026-10-02 11:30:00
+3,3,Web Dev Bootcamp,Aditya Verma,aditya@example.com,booked,Attended,SE-TICKET-03-ADITYA,2026-10-03 09:45:00
+4,4,Cultural Fest 2026,Priya Sharma,priya@example.com,booked,Not Attended,SE-TICKET-04-PRIYA,2026-10-04 14:20:00
+5,5,Cloud Computing Seminar,Rahul Mehta,rahul@example.com,booked,Attended,SE-TICKET-05-RAHUL,2026-10-05 16:10:00
+6,6,Robotics Challenge,Ananya Reddy,ananya@example.com,booked,Attended,SE-TICKET-06-ANANYA,2026-10-06 10:00:00
+7,7,Cyber Security Masterclass,Alex Johnson,alex@example.com,booked,Attended,SE-TICKET-07-ALEX,2026-10-07 12:00:00
+8,8,Data Science Summit,Sarah Connor,sarah@example.com,booked,Attended,SE-TICKET-08-SARAH,2026-10-08 09:15:00
+9,9,Mobile App Hackathon,John Doe,john@example.com,booked,Not Attended,SE-TICKET-09-JOHN,2026-10-09 13:40:00
+10,10,UI/UX Design Sprint,Michael Scott,michael@example.com,booked,Attended,SE-TICKET-10-MICHAEL,2026-10-10 15:20:00
+11,11,DevOps & CI/CD Workshop,Dwight Schrute,dwight@example.com,booked,Attended,SE-TICKET-11-DWIGHT,2026-10-11 11:05:00
+12,12,Competitive Coding Clash,Jim Halpert,jim@example.com,cancelled,Not Attended,SE-TICKET-12-JIM,2026-10-12 17:30:00
+13,13,QuantumXpo & Innovation Showcase,Rohan Gupta,rohan@example.com,booked,Attended,SE-TICKET-13-ROHAN,2026-10-13 10:45:00
+14,14,Future Tech & Hardware Expo,Sneha Patil,sneha@example.com,booked,Attended,SE-TICKET-14-SNEHA,2026-10-14 09:50:00
+15,15,Solo Coding Championship 2026,Vikram Singh,vikram@example.com,booked,Attended,SE-TICKET-15-VIKRAM,2026-10-15 14:15:00

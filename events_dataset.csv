@@ -1,0 +1,64 @@
+table_name,record_id,name_or_title,email_or_subject,role_or_category,status_or_tag,degree_or_department,branch_or_mode,year_or_level,date_or_start,time_or_end,venue_or_duration,seats_or_questions,rating_or_score,qr_code_or_roll,description_or_phone
+students,1,Demo Student,student@example.com,student,active,B.Tech,Computer Science,3rd Year,,,Aditya University,,,21A91A0501,+91 9876543210
+students,2,Katakam Dhanushya,katakamdhanushya@gmail.com,student,active,B.Tech,Computer Science,3rd Year,,,Aditya University,,,22A91A0512,+91 9876543211
+students,3,Aditya Verma,aditya@example.com,organizer,active,B.Tech,Computer Science,4th Year,,,Aditya University,,,20A91A0520,+91 9876543212
+students,4,Priya Sharma,priya@example.com,student,active,B.Tech,Electronics & Comm,3rd Year,,,Aditya University,,,21A91A0415,+91 9876543213
+students,5,Rahul Mehta,rahul@example.com,student,active,B.Tech,Information Tech,2nd Year,,,Aditya University,,,22A91A1234,+91 9876543214
+students,6,Ananya Reddy,ananya@example.com,student,active,B.Tech,AI & Data Science,3rd Year,,,Aditya University,,,21A91A4201,+91 9876543215
+students,7,Alex Johnson,alex@example.com,student,active,B.Tech,Computer Science,4th Year,,,Aditya University,,,20A91A0588,+91 9876543216
+students,8,Sarah Connor,sarah@example.com,organizer,active,B.Tech,Cyber Security,4th Year,,,Aditya University,,,20A91A4601,+91 9876543217
+students,9,John Doe,john@example.com,student,active,B.Tech,Mechanical Eng,2nd Year,,,Aditya University,,,22A91A0310,+91 9876543218
+students,10,Michael Scott,michael@example.com,student,active,MBA,Management,1st Year,,,Aditya University,,,23A91E0012,+91 9876543219
+students,11,Dwight Schrute,dwight@example.com,student,active,B.Tech,Agriculture & Tech,4th Year,,,Aditya University,,,20A91A3502,+91 9876543220
+students,12,Jim Halpert,jim@example.com,student,active,B.Tech,Design Studio,3rd Year,,,Aditya University,,,21A91A0567,+91 9876543221
+students,13,Rohan Gupta,rohan@example.com,student,active,B.Tech,Data Science,2nd Year,,,Aditya University,,,22A91A4405,+91 9876543222
+students,14,Sneha Patil,sneha@example.com,student,active,B.Tech,Robotics,3rd Year,,,Aditya University,,,21A91A0450,+91 9876543223
+students,15,Vikram Singh,vikram@example.com,student,active,B.Tech,Electronics,4th Year,,,Aditya University,,,20A91A0410,+91 9876543224
+events,1,AI & ML Workshop,Workshop,Workshop,upcoming,Computer Science,Max Team: 1,,2026-10-15,10:00 AM,Lab 204,60,4.8,,"Hands-on session on building ML models with Python, PyTorch & Scikit-Learn."
+events,2,Hackathon 2026,Hackathon,Hackathon,upcoming,Computer Science,Max Team: 4,,2026-10-22,09:00 AM,Main Auditorium,120,4.9,,24-hour non-stop hackathon building real-world AI & Web3 applications.
+events,3,Web Dev Bootcamp,Workshop,Workshop,upcoming,Computer Science,Max Team: 2,,2026-10-28,02:00 PM,Lab 204,80,4.7,,"Full-stack development with HTML5, CSS3, JavaScript, React & Node.js."
+events,4,Cultural Fest 2026,Cultural,Cultural,upcoming,Management,Max Team: 5,,2026-11-05,11:00 AM,Open Ground,200,4.9,,"Annual campus cultural extravaganza with concerts, dance & drama performances."
+events,5,Cloud Computing Seminar,Seminar,Seminar,upcoming,Electronics,Max Team: 1,,2026-11-12,03:00 PM,Room 301,50,4.6,,"Architecting scalable cloud microservices with AWS, Docker & Kubernetes."
+events,6,Robotics Challenge,Hackathon,Hackathon,upcoming,Mechanical,Max Team: 3,,2026-11-18,09:30 AM,Lab 204,30,4.8,,"Design, program & race autonomous obstacle-avoiding bots."
+events,7,Cyber Security Masterclass,Workshop,Workshop,upcoming,Computer Science,Max Team: 2,,2026-11-25,11:00 AM,Room 301,45,4.7,,"Ethical hacking, penetration testing & network defense basics."
+events,8,Data Science Summit,Seminar,Seminar,upcoming,Management,Max Team: 1,,2026-11-30,10:30 AM,Main Auditorium,90,4.5,,"Keynote talks on Big Data, SQL analytics & predictive modeling."
+events,9,Mobile App Hackathon,Hackathon,Hackathon,upcoming,Computer Science,Max Team: 4,,2026-12-05,09:00 AM,Main Auditorium,70,4.8,,Build cross-platform iOS & Android mobile apps using Flutter & React Native.
+events,10,UI/UX Design Sprint,Workshop,Workshop,upcoming,Design Studio,Max Team: 3,,2026-12-10,01:30 PM,Design Studio,40,4.9,,"Master Figma wireframing, component design systems & user research."
+events,11,DevOps & CI/CD Workshop,Workshop,Workshop,upcoming,Computer Science,Max Team: 2,,2026-12-15,02:30 PM,Lab 204,55,4.7,,"Automate build pipelines using GitHub Actions, Jenkins & Docker."
+events,12,Competitive Coding Clash,Hackathon,Hackathon,upcoming,Computer Science,Max Team: 5,,2026-12-20,04:00 PM,Lab 204,100,4.9,,Speed coding competition solving algorithmic problems & data structure puzzles.
+events,13,QuantumXpo & Innovation Showcase,Project Expo,Project Expo,upcoming,Computer Science,Max Team: 5,,2026-12-24,10:00 AM,Main Auditorium,150,4.9,,Showcase quantum & AI projects built by student teams to industry leaders.
+events,14,Future Tech & Hardware Expo,Project Expo,Project Expo,upcoming,Electronics,Max Team: 4,,2026-12-28,11:30 AM,Open Ground,100,4.8,,"Exhibition of IoT robotics, embedded systems & renewable energy prototypes."
+events,15,Solo Coding Championship 2026,Coding,Coding,upcoming,Computer Science,Max Team: 1,,2026-10-18,11:00 AM,Lab 102,50,4.9,,1-on-1 solo competitive programming contest testing algorithms speed.
+events,16,Tech Talk & Career Seminar,Seminar,Seminar,upcoming,Electronics,Max Team: 1,,2026-10-24,03:30 PM,Auditorium B,100,4.7,,Industry experts share insights on AI careers and tech resume building.
+events,17,Blockchain & Smart Contracts Bootcamp,Workshop,Workshop,upcoming,Computer Science,Max Team: 2,,2026-11-02,10:00 AM,Lab 305,60,4.8,,"Learn Solidity, Ethereum micro-transactions and decentralized finance DApps."
+events,18,Augmented Reality & VR Expo,Project Expo,Project Expo,upcoming,Design Studio,Max Team: 3,,2026-11-08,01:00 PM,Innovation Center,80,4.7,,"Explore Unity 3D spatial computing, Oculus headsets and ARKit development."
+events,19,Natural Language Processing Masterclass,Workshop,Workshop,upcoming,Computer Science,Max Team: 1,,2026-11-14,09:00 AM,Lab 204,50,4.9,,"Building LLMs, Transformers, BERT and RAG AI applications using Python."
+events,20,Game Development 48H Sprint,Hackathon,Hackathon,upcoming,Computer Science,Max Team: 4,,2026-11-22,10:00 AM,Gaming Arena,60,4.8,,Design 2D and 3D indie games with Unreal Engine 5 and C++.
+bookings,1,Demo Student,student@example.com,AI & ML Workshop,booked,Event #1,,,2026-10-01,10:15:00,Attended,1,,SE-TICKET-01-STUDENT,Attendance: Attended
+bookings,2,Katakam Dhanushya,katakamdhanushya@gmail.com,Hackathon 2026,booked,Event #2,,,2026-10-02,11:30:00,Attended,1,,SE-TICKET-02-KATAKAM,Attendance: Attended
+bookings,3,Aditya Verma,aditya@example.com,Web Dev Bootcamp,booked,Event #3,,,2026-10-03,09:45:00,Attended,1,,SE-TICKET-03-ADITYA,Attendance: Attended
+bookings,4,Priya Sharma,priya@example.com,Cultural Fest 2026,booked,Event #4,,,2026-10-04,14:20:00,Not Attended,1,,SE-TICKET-04-PRIYA,Attendance: Not Attended
+bookings,5,Rahul Mehta,rahul@example.com,Cloud Computing Seminar,booked,Event #5,,,2026-10-05,16:10:00,Attended,1,,SE-TICKET-05-RAHUL,Attendance: Attended
+bookings,6,Ananya Reddy,ananya@example.com,Robotics Challenge,booked,Event #6,,,2026-10-06,10:00:00,Attended,1,,SE-TICKET-06-ANANYA,Attendance: Attended
+bookings,7,Alex Johnson,alex@example.com,Cyber Security Masterclass,booked,Event #7,,,2026-10-07,12:00:00,Attended,1,,SE-TICKET-07-ALEX,Attendance: Attended
+bookings,8,Sarah Connor,sarah@example.com,Data Science Summit,booked,Event #8,,,2026-10-08,09:15:00,Attended,1,,SE-TICKET-08-SARAH,Attendance: Attended
+bookings,9,John Doe,john@example.com,Mobile App Hackathon,booked,Event #9,,,2026-10-09,13:40:00,Not Attended,1,,SE-TICKET-09-JOHN,Attendance: Not Attended
+bookings,10,Michael Scott,michael@example.com,UI/UX Design Sprint,booked,Event #10,,,2026-10-10,15:20:00,Attended,1,,SE-TICKET-10-MICHAEL,Attendance: Attended
+bookings,11,Dwight Schrute,dwight@example.com,DevOps & CI/CD Workshop,booked,Event #11,,,2026-10-11,11:05:00,Attended,1,,SE-TICKET-11-DWIGHT,Attendance: Attended
+bookings,12,Jim Halpert,jim@example.com,Competitive Coding Clash,cancelled,Event #12,,,2026-10-12,17:30:00,Not Attended,1,,SE-TICKET-12-JIM,Attendance: Not Attended
+bookings,13,Rohan Gupta,rohan@example.com,QuantumXpo & Innovation Showcase,booked,Event #13,,,2026-10-13,10:45:00,Attended,1,,SE-TICKET-13-ROHAN,Attendance: Attended
+bookings,14,Sneha Patil,sneha@example.com,Future Tech & Hardware Expo,booked,Event #14,,,2026-10-14,09:50:00,Attended,1,,SE-TICKET-14-SNEHA,Attendance: Attended
+bookings,15,Vikram Singh,vikram@example.com,Solo Coding Championship 2026,booked,Event #15,,,2026-10-15,14:15:00,Attended,1,,SE-TICKET-15-VIKRAM,Attendance: Attended
+quizzes,1,Tech Coach Test - Letter Series,Letter Series,Logical Ability,expired,Logical Ability,test,any,13-03-2026 18:00,15-03-2026 23:00,30 mins,15,60%,,"Assessment mode: test, level: any, pass: 60%"
+quizzes,2,Tech Coach Test - Vocabulary,Vocabulary,Verbal Ability,expired,Verbal Ability,test,any,13-03-2026 18:00,15-03-2026 23:00,30 mins,20,60%,,"Assessment mode: test, level: any, pass: 60%"
+quizzes,3,Tech Coach Test - Profit and Loss,Profit and Loss,Arithmetic Ability,attempted,Arithmetic Ability,test,easy,27-02-2026 18:00,01-03-2026 23:00,45 mins,20,70%,,"Assessment mode: test, level: easy, pass: 70%"
+quizzes,4,Tech Coach Test - AI & ML Evaluation,AI & ML Model Evaluation,AI & Data Science,active,AI & Data Science,test,medium,12-04-2026 10:00,14-04-2026 22:00,60 mins,25,70%,,"Assessment mode: test, level: medium, pass: 70%"
+quizzes,5,Tech Coach Test - Full Stack React & Node,Full Stack React & Node Assessment,Web Development,active,Web Development,test,hard,02-05-2026 14:00,05-05-2026 23:00,60 mins,30,75%,,"Assessment mode: test, level: hard, pass: 75%"
+quizzes,6,Tech Coach Test - Cloud Architecture,Cloud Architecture & AWS Services,Cloud & DevOps,upcoming,Cloud & DevOps,test,medium,28-04-2026 15:00,30-04-2026 20:00,45 mins,25,70%,,"Assessment mode: test, level: medium, pass: 70%"
+quizzes,7,Tech Coach Test - Cyber Security,Cyber Security Penetration Quiz,Cyber Security,upcoming,Cyber Security,test,hard,18-05-2026 11:00,20-05-2026 23:00,60 mins,25,75%,,"Assessment mode: test, level: hard, pass: 75%"
+quizzes,8,Tech Coach Test - Robotics Control,Robotics Control Systems,Robotics,expired,Robotics,test,easy,10-02-2026 09:30,12-02-2026 23:00,30 mins,15,60%,,"Assessment mode: test, level: easy, pass: 60%"
+quizzes,9,Tech Coach Test - Mobile App Dev,Mobile App Flutter & React Native,Mobile Dev,upcoming,Mobile Dev,test,medium,01-06-2026 09:00,03-06-2026 22:00,45 mins,20,70%,,"Assessment mode: test, level: medium, pass: 70%"
+quizzes,10,Tech Coach Test - UI/UX Design,UI/UX Wireframing & Design Systems,UI/UX Design,attempted,UI/UX Design,test,easy,20-01-2026 13:30,22-01-2026 20:00,30 mins,15,60%,,"Assessment mode: test, level: easy, pass: 60%"
+quizzes,11,Grand Assessment - Full Stack Engineering,Full Stack Engineering Grand Test,Technical,attempted,Technical,grand,hard,01-03-2026 09:00,01-03-2026 18:00,120 mins,60,75%,,"Assessment mode: grand, level: hard, pass: 75%"
+quizzes,12,Grand Assessment - Aptitude & Reasoning,Aptitude & Reasoning Mega Mock,Logical Ability,expired,Logical Ability,grand,hard,15-02-2026 10:00,16-02-2026 20:00,90 mins,50,70%,,"Assessment mode: grand, level: hard, pass: 70%"
+quizzes,13,Grand Assessment - Global AI & Data Science,Global AI & Data Science Grand Mock,AI & Data Science,active,AI & Data Science,grand,all,10-04-2026 08:00,15-04-2026 20:00,120 mins,60,70%,,"Assessment mode: grand, level: all, pass: 70%"

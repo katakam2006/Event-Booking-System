@@ -1,0 +1,21 @@
+event_id,title,tag,department,date,time,venue,max_team_size,total_seats,rating,description
+1,AI & ML Workshop,Workshop,Computer Science,2026-10-15,10:00 AM,Lab 204,1,60,4.8,"Hands-on session on building ML models with Python, PyTorch & Scikit-Learn."
+2,Hackathon 2026,Hackathon,Computer Science,2026-10-22,09:00 AM,Main Auditorium,4,120,4.9,24-hour non-stop hackathon building real-world AI & Web3 applications.
+3,Web Dev Bootcamp,Workshop,Computer Science,2026-10-28,02:00 PM,Lab 204,2,80,4.7,"Full-stack development with HTML5, CSS3, JavaScript, React & Node.js."
+4,Cultural Fest 2026,Cultural,Management,2026-11-05,11:00 AM,Open Ground,5,200,4.9,"Annual campus cultural extravaganza with concerts, dance & drama performances."
+5,Cloud Computing Seminar,Seminar,Electronics,2026-11-12,03:00 PM,Room 301,1,50,4.6,"Architecting scalable cloud microservices with AWS, Docker & Kubernetes."
+6,Robotics Challenge,Hackathon,Mechanical,2026-11-18,09:30 AM,Lab 204,3,30,4.8,"Design, program & race autonomous obstacle-avoiding bots."
+7,Cyber Security Masterclass,Workshop,Computer Science,2026-11-25,11:00 AM,Room 301,2,45,4.7,"Ethical hacking, penetration testing & network defense basics."
+8,Data Science Summit,Seminar,Management,2026-11-30,10:30 AM,Main Auditorium,1,90,4.5,"Keynote talks on Big Data, SQL analytics & predictive modeling."
+9,Mobile App Hackathon,Hackathon,Computer Science,2026-12-05,09:00 AM,Main Auditorium,4,70,4.8,Build cross-platform iOS & Android mobile apps using Flutter & React Native.
+10,UI/UX Design Sprint,Workshop,Design Studio,2026-12-10,01:30 PM,Design Studio,3,40,4.9,"Master Figma wireframing, component design systems & user research."
+11,DevOps & CI/CD Workshop,Workshop,Computer Science,2026-12-15,02:30 PM,Lab 204,2,55,4.7,"Automate build pipelines using GitHub Actions, Jenkins & Docker."
+12,Competitive Coding Clash,Hackathon,Computer Science,2026-12-20,04:00 PM,Lab 204,5,100,4.9,Speed coding competition solving algorithmic problems & data structure puzzles.
+13,QuantumXpo & Innovation Showcase,Project Expo,Computer Science,2026-12-24,10:00 AM,Main Auditorium,5,150,4.9,Showcase quantum & AI projects built by student teams to industry leaders.
+14,Future Tech & Hardware Expo,Project Expo,Electronics,2026-12-28,11:30 AM,Open Ground,4,100,4.8,"Exhibition of IoT robotics, embedded systems & renewable energy prototypes."
+15,Solo Coding Championship 2026,Coding,Computer Science,2026-10-18,11:00 AM,Lab 102,1,50,4.9,1-on-1 solo competitive programming contest testing algorithms speed.
+16,Tech Talk & Career Seminar,Seminar,Electronics,2026-10-24,03:30 PM,Auditorium B,1,100,4.7,Industry experts share insights on AI careers and tech resume building.
+17,Blockchain & Smart Contracts Bootcamp,Workshop,Computer Science,2026-11-02,10:00 AM,Lab 305,2,60,4.8,"Learn Solidity, Ethereum micro-transactions and decentralized finance DApps."
+18,Augmented Reality & VR Expo,Project Expo,Design Studio,2026-11-08,01:00 PM,Innovation Center,3,80,4.7,"Explore Unity 3D spatial computing, Oculus headsets and ARKit development."
+19,Natural Language Processing Masterclass,Workshop,Computer Science,2026-11-14,09:00 AM,Lab 204,1,50,4.9,"Building LLMs, Transformers, BERT and RAG AI applications using Python."
+20,Game Development 48H Sprint,Hackathon,Computer Science,2026-11-22,10:00 AM,Gaming Arena,4,60,4.8,Design 2D and 3D indie games with Unreal Engine 5 and C++.

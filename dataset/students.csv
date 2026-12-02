@@ -1,0 +1,16 @@
+student_id,name,email,role,degree,branch,year,college,roll_number,phone
+1,Demo Student,student@example.com,student,B.Tech,Computer Science,3rd Year,Aditya University,21A91A0501,+91 9876543210
+2,Katakam Dhanushya,katakamdhanushya@gmail.com,student,B.Tech,Computer Science,3rd Year,Aditya University,22A91A0512,+91 9876543211
+3,Aditya Verma,aditya@example.com,organizer,B.Tech,Computer Science,4th Year,Aditya University,20A91A0520,+91 9876543212
+4,Priya Sharma,priya@example.com,student,B.Tech,Electronics & Comm,3rd Year,Aditya University,21A91A0415,+91 9876543213
+5,Rahul Mehta,rahul@example.com,student,B.Tech,Information Tech,2nd Year,Aditya University,22A91A1234,+91 9876543214
+6,Ananya Reddy,ananya@example.com,student,B.Tech,AI & Data Science,3rd Year,Aditya University,21A91A4201,+91 9876543215
+7,Alex Johnson,alex@example.com,student,B.Tech,Computer Science,4th Year,Aditya University,20A91A0588,+91 9876543216
+8,Sarah Connor,sarah@example.com,organizer,B.Tech,Cyber Security,4th Year,Aditya University,20A91A4601,+91 9876543217
+9,John Doe,john@example.com,student,B.Tech,Mechanical Eng,2nd Year,Aditya University,22A91A0310,+91 9876543218
+10,Michael Scott,michael@example.com,student,MBA,Management,1st Year,Aditya University,23A91E0012,+91 9876543219
+11,Dwight Schrute,dwight@example.com,student,B.Tech,Agriculture & Tech,4th Year,Aditya University,20A91A3502,+91 9876543220
+12,Jim Halpert,jim@example.com,student,B.Tech,Design Studio,3rd Year,Aditya University,21A91A0567,+91 9876543221
+13,Rohan Gupta,rohan@example.com,student,B.Tech,Data Science,2nd Year,Aditya University,22A91A4405,+91 9876543222
+14,Sneha Patil,sneha@example.com,student,B.Tech,Robotics,3rd Year,Aditya University,21A91A0450,+91 9876543223
+15,Vikram Singh,vikram@example.com,student,B.Tech,Electronics,4th Year,Aditya University,20A91A0410,+91 9876543224

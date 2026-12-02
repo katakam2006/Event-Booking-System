@@ -1,0 +1,14 @@
+quiz_id,title,subject,category,mode,level,status,start_time,end_time,duration_minutes,total_questions,passing_score
+1,Tech Coach Test - Letter Series,Letter Series,Logical Ability,test,any,expired,13-03-2026 18:00,15-03-2026 23:00,30,15,60%
+2,Tech Coach Test - Vocabulary,Vocabulary,Verbal Ability,test,any,expired,13-03-2026 18:00,15-03-2026 23:00,30,20,60%
+3,Tech Coach Test - Profit and Loss,Profit and Loss,Arithmetic Ability,test,easy,attempted,27-02-2026 18:00,01-03-2026 23:00,45,20,70%
+4,Tech Coach Test - AI & ML Evaluation,AI & ML Model Evaluation,AI & Data Science,test,medium,active,12-04-2026 10:00,14-04-2026 22:00,60,25,70%
+5,Tech Coach Test - Full Stack React & Node,Full Stack React & Node Assessment,Web Development,test,hard,active,02-05-2026 14:00,05-05-2026 23:00,60,30,75%
+6,Tech Coach Test - Cloud Architecture,Cloud Architecture & AWS Services,Cloud & DevOps,test,medium,upcoming,28-04-2026 15:00,30-04-2026 20:00,45,25,70%
+7,Tech Coach Test - Cyber Security,Cyber Security Penetration Quiz,Cyber Security,test,hard,upcoming,18-05-2026 11:00,20-05-2026 23:00,60,25,75%
+8,Tech Coach Test - Robotics Control,Robotics Control Systems,Robotics,test,easy,expired,10-02-2026 09:30,12-02-2026 23:00,30,15,60%
+9,Tech Coach Test - Mobile App Dev,Mobile App Flutter & React Native,Mobile Dev,test,medium,upcoming,01-06-2026 09:00,03-06-2026 22:00,45,20,70%
+10,Tech Coach Test - UI/UX Design,UI/UX Wireframing & Design Systems,UI/UX Design,test,easy,attempted,20-01-2026 13:30,22-01-2026 20:00,30,15,60%
+11,Grand Assessment - Full Stack Engineering,Full Stack Engineering Grand Test,Technical,grand,hard,attempted,01-03-2026 09:00,01-03-2026 18:00,120,60,75%
+12,Grand Assessment - Aptitude & Reasoning,Aptitude & Reasoning Mega Mock,Logical Ability,grand,hard,expired,15-02-2026 10:00,16-02-2026 20:00,90,50,70%
+13,Grand Assessment - Global AI & Data Science,Global AI & Data Science Grand Mock,AI & Data Science,grand,all,active,10-04-2026 08:00,15-04-2026 20:00,120,60,70%
