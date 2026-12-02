@@ -13,9 +13,10 @@ A full-stack campus event, workshop, hackathon, and assessment booking platform 
 
 ## Tech Stack
 
-- **Frontend**: HTML, CSS, Vanilla JavaScript (`frontend/index.html`) served by Express
+- **Frontend**: HTML (`frontend/index.html`), CSS (`frontend/styles.css`), Vanilla JavaScript (`frontend/app.js`) served by Express
 - **Backend**: Node.js, Express (`express`), `cors`, `dotenv`, `nodemailer`, `node-cron`
-- **Database**: SQLite (`sqlite3`) / MySQL (`mysql2`)
+- **Database**: SQL (`backend/schema.sql`, `dataset/dataset.sql`) with SQLite (`sqlite3`) / MySQL (`mysql2`)
+- **CLI Companion**: Java (`java/SmartEventCli.java`) for CSV dataset summary & live API health check
 
 ## Project Structure
 
@@ -37,7 +38,14 @@ API_Project/
 │   ├── quizzes.csv
 │   └── students.csv
 ├── frontend/
-│   └── index.html            # Complete frontend application
+│   ├── index.html            # Main HTML structure
+│   ├── styles.css            # Application stylesheet
+│   └── app.js                # Frontend application logic
+├── java/
+│   ├── BookingRecord.java    # Booking data model
+│   ├── EventRecord.java      # Event data model
+│   └── SmartEventCli.java    # Java CLI summary & API health utility
+├── .gitattributes            # GitHub Linguist SQL detection config
 └── events_dataset.csv
 ```
 
@@ -114,4 +122,13 @@ With the server running on `http://localhost:5000`, run:
 ```bash
 cd backend
 node test_concurrency.js
+```
+
+## Java CLI Companion
+
+Compile and run the Java CLI summary (add `--api` while the server is running to also check `/api/health`):
+
+```bash
+javac java/*.java
+java -cp java SmartEventCli --api
 ```
